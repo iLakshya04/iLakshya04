@@ -8,10 +8,10 @@ Electronics engineering graduate from IIT (BHU) Varanasi. I build web apps, work
 
 | Project | What it is | Try it |
 |---|---|---|
+| [**World Master**](https://github.com/iLakshya04/World-Master) | Health checks for diabetes, heart disease and Parkinson's that show their reasons. The heart data's labels turned out to be reversed, and this version corrects them. Python and JavaScript, in English and Hindi | [Live app](https://ilakshya04.github.io/World-Master/#heart-example) |
 | [**Vyapar Desk**](https://github.com/iLakshya04/vyapar-desk) | Billing, stock and payment tracking for a small Indian shop. React and TypeScript | [Live demo](https://ilakshya04.github.io/vyapar-desk/) |
 | [**Svara Studio**](https://github.com/iLakshya04/Swar-Studio-New) | Turns English, Hindi and Hinglish scripts into speech, with subtitles. Also works as an MCP server with 30 tools | [Code](https://github.com/iLakshya04/Swar-Studio-New) |
 | [**THz unit cell predictor**](https://github.com/iLakshya04/btpsem7) | Predicts how a tiny antenna-like structure passes signals, from 51,000 simulation points. University team project | [Live app](https://ilakshya04.github.io/btpsem7/) |
-| [**Disease prediction**](https://github.com/iLakshya04/World-Master) | Checks health data for signs of diabetes, heart disease and Parkinson's using three trained models. Labels in English and Hindi. University exploratory project | [Code](https://github.com/iLakshya04/World-Master) |
 | [**Crypto Dashboard**](https://github.com/iLakshya04/Crypto-Dashboard-) | Live coin prices, charts and a portfolio view. React and the CoinGecko API | [Live demo](https://crypto-dashboard-xi-coral.vercel.app) |
 | [**Calculators**](https://github.com/iLakshya04/freelance-calculators) | GST, EMI, discount, margin and other everyday calculators | [Open](https://ilakshya04.github.io/freelance-calculators/) |
 
